@@ -1,0 +1,13 @@
+.re-edit/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+scripts/motion/node_modules/
+.pytest_cache/
+*.mp4
+*.mov
+*.webm
+*.wav
+.DS_Store
+Thumbs.db
